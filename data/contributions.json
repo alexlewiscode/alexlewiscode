@@ -1,12 +1,12 @@
 {
   "username": "alexlewiscode",
-  "generated_at": "2026-12-25T13:38:28.044288+00:00",
-  "total": 28,
-  "current_streak": 0,
-  "longest_streak": 1,
+  "generated_at": "2026-12-26T12:55:03.170384+00:00",
+  "total": 129,
+  "current_streak": 2,
+  "longest_streak": 2,
   "best_day": {
-    "date": "2026-09-27",
-    "count": 20,
+    "date": "2026-12-25",
+    "count": 84,
     "level": 4
   },
   "days": [
@@ -1203,7 +1203,7 @@
     {
       "date": "2026-08-16",
       "count": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-17",
@@ -1248,7 +1248,7 @@
     {
       "date": "2026-08-25",
       "count": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-26",
@@ -1273,7 +1273,7 @@
     {
       "date": "2026-08-30",
       "count": 3,
-      "level": 4
+      "level": 1
     },
     {
       "date": "2026-08-31",
@@ -1348,7 +1348,7 @@
     {
       "date": "2026-09-14",
       "count": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-09-15",
@@ -1423,7 +1423,7 @@
     {
       "date": "2026-09-29",
       "count": 2,
-      "level": 3
+      "level": 1
     },
     {
       "date": "2026-09-30",
@@ -1857,8 +1857,13 @@
     },
     {
       "date": "2026-12-25",
-      "count": 0,
-      "level": 0
+      "count": 84,
+      "level": 4
+    },
+    {
+      "date": "2026-12-26",
+      "count": 17,
+      "level": 4
     }
   ]
 }
